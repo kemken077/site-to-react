@@ -1,0 +1,16 @@
+{
+  "name": "site-to-react",
+  "version": "1.0.0",
+  "description": "Replicate a rendered website as a plain React + Vite project",
+  "type": "module",
+  "bin": {
+    "site-to-react": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "node-html-parser": "^6.1.13",
+    "playwright": "^1.45.0"
+  }
+}
